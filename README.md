@@ -141,19 +141,8 @@ o	Y1
 •	Verify that Y0 = D and Y1 = 0 whenever S = 0, and Y1 = D and Y0 = 0 whenever S = 1.
 •	Confirm that Y0 and Y1 are never both high at the same time, since only one output is active per select value.
 The waveform should agree with the truth table.
-```
-Time=0 S=0 A=0 B=0 Y=0 | D=0 Y0=0 Y1=0
-Time=10 S=0 A=0 B=1 Y=0 | D=1 Y0=1 Y1=0
-Time=20 S=0 A=1 B=0 Y=1 | D=1 Y0=1 Y1=0
-Time=30 S=0 A=1 B=1 Y=1 | D=0 Y0=0 Y1=0
-Time=40 S=1 A=0 B=0 Y=0 | D=0 Y0=0 Y1=0
-Time=50 S=1 A=0 B=1 Y=1 | D=1 Y0=0 Y1=1
-Time=60 S=1 A=1 B=0 Y=0 | D=1 Y0=0 Y1=1
-Time=70 S=1 A=1 B=1 Y=1 | D=0 Y0=0 Y1=0
-$finish called from file "tb4.v", line 45.
-$finish at simulation time 90
-           V C S   S i m u l a t i o n   R e p o r t
-```
+<img width="812" height="303" alt="image" src="https://github.com/user-attachments/assets/bb41b84b-b171-4958-b674-05753a6fdd54" />
+
 
 ## Expected Result
 
